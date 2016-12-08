@@ -12,4 +12,5 @@ Vi har redigerat några bilder i Photoshop, t.ex. genom att kombinera olika bild
 
 ## Projektets deltagare
 Elin Esping 2A
+
 Lucas Henrikssson 2A
