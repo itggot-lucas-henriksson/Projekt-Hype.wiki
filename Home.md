@@ -14,6 +14,6 @@ Vi har redigerat några bilder i Photoshop, t.ex. genom att kombinera olika bild
 ![Självskattning](https://s24.postimg.org/49w03xfo5/Sj_lvskattning.png)
 
 ## Projektets deltagare
-Elin Esping 2A
+**Elin Esping 2A**
 
-Lucas Henrikssson 2A
+**Lucas Henrikssson 2A**
