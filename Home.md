@@ -7,6 +7,9 @@ Vi är nöjda med projektet, men om vi hade haft mer tid hade vi kollat på hur 
 
 Vi har redigerat några bilder i Photoshop, t.ex. genom att kombinera olika bilder och lägga till text samt anpassa storlek. Vi glömde dock att spara psd-filerna från redigeringen, och det är något vi ska tänka på till nästa gång. CSS koden optimerades via hemsidan http://www.cssportal.com/css-optimize/ för att bli kortare och därmed laddas snabbare. Efter optimeringen testades den nya CSS:en så att alla sidor såg ut som de skulle. 
 
+**Skissen**
+![Skiss](https://s15.postimg.org/tlj4wovx7/Skiss.png)
+
 ## 2. Självskattning
 ![Självskattning](https://s24.postimg.org/49w03xfo5/Sj_lvskattning.png)
 
